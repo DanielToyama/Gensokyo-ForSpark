@@ -1,6 +1,6 @@
 # Gensokyo-ForSpark
 
-**QQ 官方机器人 → OneBot v11 适配层，为 SparkBridge 群服互通场景定制。**
+**QQ 官方机器人 → OneBot v11 适配层，为 SparkBridge 群服互通场景定制。（理论上适合所有的Onebot项目移植到QQ官方）**
 
 基于 [hoshinonyaruko/gensokyo](https://github.com/hoshinonyaruko/gensokyo) 的 GPLv3 分叉，由 DanielToyama 独立维护。**无需 QQ 小号挂机**，走官方机器人 API 稳定接入；兼容 SparkBridge、Koishi、NoneBot2、Mirai 等 OneBot v11 生态。
 
